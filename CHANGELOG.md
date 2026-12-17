@@ -12,6 +12,10 @@ file was first written; their commit subjects were in Portuguese and stay that
 way in the history, so the descriptions here are translations, not the original
 subjects.
 
+## 1.1.2 - The benchmark copy can say the day a run was made and when its session started and ended
+
+`tools/sync-ai-benchmark.py` of SHVIA-SITE now shows, in each line of "Run by run", the day the run was made, with the hours its session started and ended on hover (ai-benchmark 0.2.406 publishes `started` and `ended` on every run, on the lab's clock, UTC−3). Four keys in `ai_benchmark`, in both languages and nothing else: `more_date` (the day, `:d :month :y`), `months_short` (the twelve short month names: `Jan` … `Dec`, `jan.` … `dez.`), `more_date_help` (the start and end hours, same day) and `more_date_help_span` (the start and end with their days, for a session that crossed midnight). No page of this site reads them: the benchmark is rendered on shvia.org.
+
 ## 1.1.1 - The copy of the next-series pages says what they show once both tracks have cases: the Benchmark page's introduction and the Security page's description
 
 The pages that read this copy are rendered on shvia.org (`tools/sync-ai-benchmark.py` of SHVIA-SITE reads these files), and until now every sentence that spoke of results in the next series assumed that only the Default track had any. Three additions, in both languages and nothing else: `ai_benchmark.next_intro_results_both`, the introduction of the "next series" section of the Benchmark page for the day both tracks have an aggregate (the existing `next_intro_results` says that Security has no results yet, which stops being true then), and `leb_security.meta_description_result`, the description of the Security page once it shows its cases, like the Default page's. The comments at the head of `leb_series` and `leb_security`, which said the Default page alone shows the cases, say that each track page does once the synced results carry its instance's aggregate.
