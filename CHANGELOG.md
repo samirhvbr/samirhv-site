@@ -12,6 +12,10 @@ file was first written; their commit subjects were in Portuguese and stay that
 way in the history, so the descriptions here are translations, not the original
 subjects.
 
+## 1.1.3 - The benchmark copy can list a run outside the score, a revisit or a run past the case of five, and say why
+
+`tools/sync-ai-benchmark.py` of SHVIA-SITE lists, in the details of an entry, the runs that ai-benchmark 0.2.408 publishes under `extra_runs`: runs shown for the record that enter no figure (the owner's decision of 2026-12-17: a revisit, or a run past the case of five of a merged entry). Three keys in `ai_benchmark`, in both languages and nothing else: `more_extra_runs` (the title, "Outside the score" / "Fora do cálculo"), `more_extra_note` (one sentence saying those runs enter no figure) and `more_extra_kind` (the label of each kind, `beyond_case` and `revisit`). No page of this site reads them: the benchmark is rendered on shvia.org.
+
 ## 1.1.2 - The benchmark copy can say the day a run was made and when its session started and ended
 
 `tools/sync-ai-benchmark.py` of SHVIA-SITE now shows, in each line of "Run by run", the day the run was made, with the hours its session started and ended on hover (ai-benchmark 0.2.406 publishes `started` and `ended` on every run, on the lab's clock, UTC−3). Four keys in `ai_benchmark`, in both languages and nothing else: `more_date` (the day, `:d :month :y`), `months_short` (the twelve short month names: `Jan` … `Dec`, `jan.` … `dez.`), `more_date_help` (the start and end hours, same day) and `more_date_help_span` (the start and end with their days, for a session that crossed midnight). No page of this site reads them: the benchmark is rendered on shvia.org.
