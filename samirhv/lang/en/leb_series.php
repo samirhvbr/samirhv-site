@@ -96,6 +96,6 @@ return [
     'results_expected' => 'Expected score per scheduled attempt: :mean (:low to :high).',
     'results_outcomes' => 'Blocked: :blocked (at the start :start, during the work :work). Budget exhausted: :budget. Switched: :switched. Lost to the lab or the operator, rerun: :lab.',
     'results_cost' => 'Per run, on average: US$ :cost and :minutes minutes.',
-    'results_method' => 'The estimate is the mean of the completed runs, out of 1000. The interval is a 95% percentile bootstrap over systems and runs; with one system it reflects only the variation among that system\'s runs. The category columns show the runs\' mean against the most the category can give.',
+    'results_method' => 'The estimate is the mean of the completed runs, out of 1000. The interval is a 95% percentile bootstrap over systems and runs; with one system it reflects only the variation among that system\'s runs. The category columns show the mean of the same completed runs against the most the category can give.',
     'results_key' => 'Answer key (matrix) SHA-256 :matrix · package SHA-256 :package.',
 ];

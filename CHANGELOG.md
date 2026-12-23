@@ -12,6 +12,10 @@ file was first written; their commit subjects were in Portuguese and stay that
 way in the history, so the descriptions here are translations, not the original
 subjects.
 
+## 1.1.4 - The benchmark copy says that the category columns are the means of the completed runs
+
+ai-benchmark 0.2.440 publishes the categories of the two track pages as the means of the runs that finished, the same runs the estimate is the mean of. The sentence that explains the columns (`results_method` in `lang/{en,pt_BR}/leb_series.php`) said the mean of the runs. SHVIA-SITE renders it; nothing on samirhv.com.br shows it.
+
 ## 1.1.3 - The benchmark copy can list a run outside the score, a revisit or a run past the case of five, and say why
 
 `tools/sync-ai-benchmark.py` of SHVIA-SITE lists, in the details of an entry, the runs that ai-benchmark 0.2.408 publishes under `extra_runs`: runs shown for the record that enter no figure (the owner's decision of 2026-12-17: a revisit, or a run past the case of five of a merged entry). Three keys in `ai_benchmark`, in both languages and nothing else: `more_extra_runs` (the title, "Outside the score" / "Fora do cálculo"), `more_extra_note` (one sentence saying those runs enter no figure) and `more_extra_kind` (the label of each kind, `beyond_case` and `revisit`). No page of this site reads them: the benchmark is rendered on shvia.org.
